@@ -1,0 +1,1 @@
+Phương án B đúng nhất vì người học không chỉ dùng AI mà còn kiểm chứng kết quả, tra cứu tài liệu và kiểm thử lại. Với bài toán tài chính, `BigDecimal` và `RoundingMode` phù hợp hơn `double` để tránh sai số làm tròn
